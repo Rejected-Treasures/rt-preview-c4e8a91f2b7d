@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Rejected Treasures</title>
+  <meta name="description" content="Rejected Treasures is a resale shop in Painesville, Lake County, Ohio.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <div class="preview-banner">Preview draft — not the live site</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark-name">Rejected Treasures</span>
+        <span class="wordmark-rule"><span class="wordmark-star">✦</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="shop/index.html">Shop</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+<main>
+<div class="wrap contact-page">
+    <header class="page-head">
+      <p class="kicker">Contact</p>
+      <h1>Get in touch</h1>
+      <p>A question about a piece, a dealer batch, or a cleanout — call or text.</p>
+    </header>
+    <div id="asking" class="asking" hidden></div>
+    <div class="contact-block">
+      <h2>Rejected Treasures</h2>
+      <p>Painesville, Lake County, Ohio</p>
+      <a class="phone" href="tel:+12162199567">(216) 219-9567</a>
+    </div>
+  </div>
+  <script>
+    var params = new URLSearchParams(window.location.search);
+    var item = params.get("item");
+    if (item) {
+      var el = document.getElementById("asking");
+      el.hidden = false;
+      el.textContent = "Asking about " + item + ".";
+    }
+  </script>
+</main>
+  <footer class="site-footer">
+    <a class="wordmark" href="index.html">
+      <span class="wordmark-name">Rejected Treasures</span>
+      <span class="wordmark-rule"><span class="wordmark-star">✦</span></span>
+    </a>
+    <p>Painesville, Lake County, Ohio</p>
+    <p><a href="tel:+12162199567">(216) 219-9567</a></p>
+    <p class="footer-links"><a href="returns.html">Returns</a> · <a href="privacy.html">Privacy</a></p>
+    <p class="legal">© 2026 Rejected Treasures · Preview only</p>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var item = params.get("item");
+      if (item) {
+        var el = document.getElementById("asking");
+        el.hidden = false;
+        el.textContent = "Asking about " + item + ".";
+      }
+    })();
+  </script>
+</body>
+</html>
